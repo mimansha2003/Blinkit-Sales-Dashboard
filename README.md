@@ -20,7 +20,7 @@ The objective of this project is to analyze Blinkit's sales performance, custome
 - Which outlet type performs best in terms of sales and ratings?
 
 ## Dashboard
-![Blinkit Sales Analysis Dashboard](https://github.com/mimansha2003/Blinkit-Sales-Dashboard/blob/main/dashboardblinkit.png/main/dashboardblinkit.png)
+![Blinkit Sales Analysis Dashboard](https://github.com/mimansha2003/Blinkit-Sales-Dashboard/blob/main/dashboardblinkit.png)
 
 ## Tools & Technologies
 - Power BI
